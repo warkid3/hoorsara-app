@@ -1,0 +1,6 @@
+{
+  "name": "Auth Collision Handler",
+  "description": "Elegant user authentication application built on Supabase. Gracefully resolves duplicate email sign-ups when a social login (Google/Gmail) account already exists, showing a clear human-readable prompt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
